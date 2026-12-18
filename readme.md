@@ -1,8 +1,19 @@
-# FlowDesk
+# WorkFlow
 
-**FlowDesk** is a project management platform designed to help teams plan, organize, and track their projects using two different management approaches: **Scrum** or **Traditional Planning**.
+**WorkFlow** is a project management platform designed to help teams plan, organize, and track projects using two management approaches: **Scrum** or **Traditional Planning**. Teams select their methodology at project creation based on how they work.
 
-At the beginning of a project, users choose the management methodology that best suits their needs.
+---
+
+## Workflow Overview
+
+```text
+Project Creation
+  ├── Select Methodology (Scrum | Traditional Planning)
+  ├── Configure Scope & Ownership (Tasks, Deadlines, Milestones, Backlogs)
+  ├── Execute & Track (Sprints / Milestones, Assignments, Status Updates)
+  └── Review & Iterate (Progress Monitoring, Reporting, Next Cycle)
+
+```
 
 ---
 
@@ -29,12 +40,12 @@ At the beginning of a project, users choose the management methodology that best
 
 ## Architecture
 
-FlowDesk uses a separated frontend/backend architecture:
+WorkFlow uses a separated frontend/backend architecture:
 
-* **React** handles the user interface and user interactions.
-* **Django** provides the REST API and business logic.
-* **MySQL** stores project, user, task, and planning data.
-* **Docker** manages the application services and development environment.
+* **React:** Handles the user interface and user interactions.
+* **Django:** Provides the REST API and business logic.
+* **MySQL:** Stores project, user, task, and planning data.
+* **Docker:** Manages application services and the development environment.
 
 ---
 
@@ -46,4 +57,4 @@ Setup instructions coming soon.
 
 ## Project Goal
 
-The goal of FlowDesk is to provide a flexible and intuitive project management experience, allowing teams to choose the methodology that fits their workflow instead of forcing everyone to follow the same project management approach.
+Provide a flexible and intuitive project management experience that lets teams adopt the workflow that fits their needs rather than forcing a single management model.

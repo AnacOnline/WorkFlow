@@ -28,6 +28,7 @@ backend/venv/
 backend/.venv/
 backend/env/
 backend/.python-version/
+*.pyc
 
 # Django
 backend/db.sqlite3

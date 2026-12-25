@@ -1,0 +1,12 @@
+Django>=5.2,<6.0
+djangorestframework
+djangorestframework-simplejwt
+
+mysqlclient
+python-dotenv
+django-cors-headers
+drf-spectacular
+
+cloudinary
+django-cloudinary-storage
+Pillow

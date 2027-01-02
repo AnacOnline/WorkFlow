@@ -1,11 +1,11 @@
 import {Routes, Route} from "react-router-dom";
-import WorkFlow from "./Components/Pages/WorkFlow";
+import WorkFlow_Board from "./Components/Pages/WorkFlow_board.tsx";
 
 const App = () => {
   return (
     <>
         <Routes>
-              <Route path="/" element={<WorkFlow/>} />
+              <Route path="/" element={<WorkFlow_Board/>} />
         </Routes>
     </>
   )

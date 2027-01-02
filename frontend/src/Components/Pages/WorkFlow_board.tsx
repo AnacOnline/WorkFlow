@@ -1,4 +1,4 @@
-const WorkFlow = () => {
+const WorkFlow_Board = () => {
 
     return (
         <>
@@ -7,4 +7,4 @@ const WorkFlow = () => {
     )
 }
 
-export default WorkFlow;
+export default WorkFlow_Board;
